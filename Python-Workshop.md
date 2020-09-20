@@ -36,7 +36,7 @@ I am going to pull from CS 330, CS 350, CS 411W, and CS 417 lecture notes
     - [Iterators](https://www.cs.odu.edu/~tkennedy/cs330/f20/Public/designDiscussionIterators/)
   - **CS 350 - Introduction to Software Engineering**
   - **CS 411W - Professional Workforce Development II**
-    - [Git Review](https://www.cs.odu.edu/~tkennedy/cs411/f20/Public/gitIntro/)
+    - [Git Review](https://www.cs.odu.edu/~cs411/f20/Public/gitIntro/)
   - **CS 417 - Computational Methods & Software**
     - [Python non-linear solver discussion](https://www.cs.odu.edu/~tkennedy/cs417/f20/Public/solverDiscussion/)
 
