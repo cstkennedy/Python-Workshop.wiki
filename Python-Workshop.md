@@ -192,7 +192,7 @@ If we want to map these to (modern) C++, Java, and Rust... we end up with...
 I am not listing tuple as a *true* data structure.
 
 
-# Loops, Context Managers, and List/Generator Comprehensions
+# Loops and List/Generator Comprehensions
 
 This section is based on [notes from CS 330 Object Oriented Programming & Design](https://www.cs.odu.edu/~tkennedy/cs330/f20/Public/switchingToPython/index.html).
 
