@@ -7,6 +7,6 @@
   - [Code Styles](Python-Workshop#procedural-object-oriented-functional-programming)
   - [Pythonic Code](Python-Workshop#pythonic-code-good-code)
   - [Data Structures](Python-Workshop#data-structures)
-  - [Loops & List/Generator Comprehensions](Python-Workshop#loops-context-managers-and-listgenerator-comprehensions)
-  - [Contect Managers](Python-Workshop#context-managers)
+  - [Loops & List/Generator Comprehensions](Python-Workshop#loops-and-listgenerator-comprehensions)
+  - [Context Managers](Python-Workshop#context-managers)
   - [Python Includes Batteries](Python-Workshop#python-includes-batteries)
