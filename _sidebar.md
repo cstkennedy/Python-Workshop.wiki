@@ -1,4 +1,4 @@
-**Git Workshop**
+**Python Workshop**
 
   - **Introduction**
     - [Who am I?](Python-Workshop#who-am-i)
