@@ -38,7 +38,7 @@ I am going to pull from CS 330, CS 350, CS 411W, and CS 417 lecture notes.
   - **CS 417 - Computational Methods & Software**
     - [Python non-linear solver discussion](https://www.cs.odu.edu/~tkennedy/cs417/f20/Public/solverDiscussion/)
 
-I will also pull a couple examples from my previous Git workshop, <https://www.cs.odu.edu/~tkennedy/git-workshop>.
+I will also pull a couple examples from the previous (Git) workshop, <https://www.cs.odu.edu/~tkennedy/git-workshop>.
 
 
 # The Broad Strokes
