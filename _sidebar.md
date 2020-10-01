@@ -13,3 +13,4 @@
   - [Examples & Case Studeies](Python-Workshop#examples-case-studies)
     - [Monte Carlo Integration](Python-Workshop#monte-carlo-integration)
     - [If Time Permits](Python-Workshop#if-time-permits)
+  - [Git Repo](https://git-community.cs.odu.edu/tkennedy/python-workshop)
