@@ -10,7 +10,7 @@
   - [Loops & List/Generator Comprehensions](Python-Workshop#loops-and-listgenerator-comprehensions)
   - [Context Managers](Python-Workshop#context-managers)
   - [Python Includes Batteries](Python-Workshop#python-includes-batteries)
-  - [Examples & Case Studeies](Python-Workshop#examples-case-studies)
+  - [Examples & Case Studies](Python-Workshop#examples-case-studies)
     - [Monte Carlo Integration](Python-Workshop#monte-carlo-integration)
     - [If Time Permits](Python-Workshop#if-time-permits)
   - [Git Repo](https://git-community.cs.odu.edu/tkennedy/python-workshop)

@@ -62,7 +62,7 @@ point3 = (1, 7)
 points = [point1, point2, point3]
 
 for point in points:
-    print(sqrt(point.x ** 2 + point.y ** 2))
+    print(sqrt(point[0] ** 2 + point[1] ** 2))
 
 ```
 
