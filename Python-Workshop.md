@@ -414,7 +414,7 @@ dependency and configuration management.
 
 ## Monte Carlo Integration
 
-This program is from my offering of CS 417/517 Computational
+This program is from my offering of [CS 417/517 Computational
 Methods](https://www.cs.odu.edu/~tkennedy/cs417/f20/Directory/outline/index.html).
 
 Let us start with the *top*:
