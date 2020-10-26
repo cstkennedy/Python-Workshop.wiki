@@ -18,7 +18,7 @@
 
 **Python Workshop Follow-Up**
 
-  - [Introduction](Python-Workshop2)
-    - [Who am I?](Python-Workshop2#who-am-i)
-    - [Referenced Courses](Python-Workshop2#referenced-courses-materials)
-    - [The Broad Strokes](Python-Workshop2#the-broad_strokes)
+  - [Introduction](Python-Workshop-2)
+    - [Who am I?](Python-Workshop-2#who-am-i)
+    - [Referenced Courses](Python-Workshop-2#referenced-courses-materials)
+    - [The Broad Strokes](Python-Workshop-2#the-broad_strokes)
