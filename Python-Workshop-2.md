@@ -61,7 +61,7 @@ use of:
 
  I will focus on:
 
-  - Lambda functions, usage, syntax, and expressions [2 people]
+  - Lambda functions, usage, syntax, and expressions
   - Structuring large python codebases 
   - Profiling python, engineering best practices  
   - Advanced tutorials for modern development : Classes, Polymorphism,
