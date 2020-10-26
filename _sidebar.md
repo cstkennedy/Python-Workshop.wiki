@@ -14,3 +14,11 @@
     - [Monte Carlo Integration](Python-Workshop#monte-carlo-integration)
     - [If Time Permits](Python-Workshop#if-time-permits)
   - [Git Repo](https://git-community.cs.odu.edu/tkennedy/python-workshop)
+
+
+**Python Workshop Follow-Up**
+
+  - [Introduction](Python-Workshop2)
+    - [Who am I?](Python-Workshop2#who-am-i)
+    - [Referenced Courses](Python-Workshop2#referenced-courses-materials)
+    - [The Broad Strokes](Python-Workshop2#the-broad_strokes)
