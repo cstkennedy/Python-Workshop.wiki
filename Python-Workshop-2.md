@@ -144,8 +144,6 @@ Let us start with a few selected documentation examples from my [CS
 
 Doxygen can be used for *C++*. Consider the following Doxygen Example:
 
-\bExample{C++ Doxygen Documentation}
-
 ```c++
 /**
  * Retrieve the value stored in three selected Cells
@@ -163,14 +161,9 @@ Doxygen can be used for *C++*. Consider the following Doxygen Example:
 CellTriple get3Cells(int cell1Id, int cell2Id, int cell3Id) const;
 ```
 
-\eExample
-
-
 ### Java
 
 Javadoc can be used for Java. Consider the following Javadoc Example:
-
-\bExample{Javadoc Documentation}
 
 ```java
 /**
@@ -187,14 +180,10 @@ public static FlipTask[] multiThread(long numTrials, int numThreads)
     throws InterruptedException
 ```
 
-\eExample
-
 
 ### Python
 
 Pydoc or Sphinx can be used for Python. Consider the following Pydoc Example:
-
-\bExample{Python 3 Pydoc Documentation}
 
 ```python3
 def parse_raw_temps(original_temps: TextIO,
@@ -212,11 +201,8 @@ def parse_raw_temps(original_temps: TextIO,
              CPU cores)
     """
 ```
-\eExample
 
 I prefer the Sphinx/Google style for Python.
-
-\bExample{Python 3 Sphinx/Google Style Documentation}
 
 ```python3
 def parse_raw_temps(original_temps: TextIO,
@@ -236,12 +222,9 @@ def parse_raw_temps(original_temps: TextIO,
         CPU cores)
     """
 ```
-\eExample
 
 
 ### Rust
-
-\bExample{Rust Documentation}
 
 ```rust
 ///
@@ -259,8 +242,6 @@ fn upgrade_flooring(original: &House) -> House {
     //...
 }
 ```
-
-\eExample
 
 Rust and Python have similar documentation styles (give or take some `markdown`
 formatting). Since we only cover small snippets of Rust in this course (for
