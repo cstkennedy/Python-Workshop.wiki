@@ -29,3 +29,4 @@
   - [Object Oriented](Python-Workshop-2#object-oriented)
     - [Tic-Tac-Toe Example](Python-Workshop-2#tic-tac-toe-example)
     - [Tic-Tac-Toe Tests](Python-Workshop-2#tic-tac-toe-tests)
+    - [Shapes Example](Python-Workshop-2#shapes-example)
