@@ -27,3 +27,5 @@
     - [Writing Good Documentation](Python-Workshop-2#writing-good-documentation)
     - [Type Hints](Python-Workshop-2#type-hints)
   - [Object Oriented](Python-Workshop-2#object-oriented)
+    - [Tic-Tac-Toe Example](Python-Workshop-2#tic-tac-toe-example)
+    - [Tic-Tac-Toe Tests](Python-Workshop-2#tic-tac-toe-tests)
