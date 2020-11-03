@@ -22,3 +22,7 @@
     - [Who am I?](Python-Workshop-2#who-am-i)
     - [Referenced Courses](Python-Workshop-2#referenced-courses-materials)
     - [The Broad Strokes](Python-Workshop-2#the-broad_strokes)
+  - [Code Documentation](Python-Workshop-2#code-documentation)
+    - [A Few Starting Examples](Python-Workshop-2#a-few-starting-examples)
+    - [Writing Good Documentation](Python-Workshop-2#writing-good-documentation)
+    - [Type Hints](Python-Workshop-2#type-hints)
