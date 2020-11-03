@@ -26,3 +26,4 @@
     - [A Few Starting Examples](Python-Workshop-2#a-few-starting-examples)
     - [Writing Good Documentation](Python-Workshop-2#writing-good-documentation)
     - [Type Hints](Python-Workshop-2#type-hints)
+  - [Object Oriented](Python-Workshop-2#object-oriented)
