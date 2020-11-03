@@ -1057,5 +1057,5 @@ This section will focus on a [single example](https://git-community.cs.odu.edu/t
   - GIL
   - Threads vs Processes
   - Futures
-  - `ProcessPoolExecutor
+  - `ProcessPoolExecutor`
   - Simple timer with `datetime`
