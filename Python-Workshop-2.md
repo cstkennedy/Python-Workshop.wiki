@@ -673,8 +673,10 @@ class TestPlayer(unittest.TestCase):
 
 ## Shapes Example
 
-While this example focuses on polymorphism (e.g., abstract base classes), other
-topics will be discussed, e.g.,
+While [this
+example](https://git-community.cs.odu.edu/tkennedy/python-workshop/-/tree/master/OOP/Python-Shapes)
+focuses on polymorphism (e.g., abstract base classes), other topics will be
+discussed, e.g.,
 
   - Factory Pattern
   - lambda functions
