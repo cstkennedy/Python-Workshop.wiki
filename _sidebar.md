@@ -30,4 +30,8 @@
     - [Tic-Tac-Toe Example](Python-Workshop-2#tic-tac-toe-example)
     - [Tic-Tac-Toe Tests](Python-Workshop-2#tic-tac-toe-tests)
     - [Shapes Example](Python-Workshop-2#shapes-example)
+      - [shape.py](Python-Workshop-2#shapepy)
+      - [square.py](Python-Workshop-2#squarepy)
+      - [shape_factory.py](Python-Workshop-2#shape_factorypy)
+      - [run_shapes.py](Python-Workshop-2#run_shapespy)
   - [Threads & Processes](Python-Workshop-2#threads-processes)
