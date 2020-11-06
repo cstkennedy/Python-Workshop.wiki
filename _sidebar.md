@@ -29,6 +29,7 @@
   - [Object Oriented](Python-Workshop-2#object-oriented)
     - [Tic-Tac-Toe Example](Python-Workshop-2#tic-tac-toe-example)
     - [Tic-Tac-Toe Tests](Python-Workshop-2#tic-tac-toe-tests)
+    - [Data Classes & Abstract Base Classes](Python-Workshop-2#data-classes-abstract-base-classes)
     - [Shapes Example](Python-Workshop-2#shapes-example)
       - [shape.py](Python-Workshop-2#shapepy)
       - [square.py](Python-Workshop-2#squarepy)
