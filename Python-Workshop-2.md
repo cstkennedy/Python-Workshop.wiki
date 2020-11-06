@@ -670,9 +670,9 @@ There are a quite a few useful OOP modules and decorators in Python, including:
   - [`collections.abc`](https://docs.python.org/3/library/collections.abc.html)
   - [Data Classes](https://docs.python.org/3/library/dataclasses.html)
 
-Let us take a quick look at an example of a [linked list from CS 330 Object
+Let us take a quick look at an example of a [linked list from CS 330 (Object
 Oriented Programming &
-Design](https://git-community.cs.odu.edu/tkennedy/python-workshop/-/tree/master/OOP/Linked-List).
+Design)](https://git-community.cs.odu.edu/tkennedy/python-workshop/-/tree/master/OOP/Linked-List).
 
 ```python
 """
