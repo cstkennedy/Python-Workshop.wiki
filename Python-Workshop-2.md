@@ -71,7 +71,7 @@ I was not able to incorporate the following topics (due to time):
   - Python for Machine learning, Tensorflow
   - Data and workflow management
   - Pandas Dataframe usage
-  - How do we use RDD and DataFrame.
+  - How do we use RDD and DataFrame?
   - Implementing cryptographic algorithms  
   - Debugging options in Python (A language that promotes rapid development is
     usually hard to debug. How can we do it in Python? ) *Note:
