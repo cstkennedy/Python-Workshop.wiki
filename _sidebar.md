@@ -36,3 +36,11 @@
       - [shape_factory.py](Python-Workshop-2#shape_factorypy)
       - [run_shapes.py](Python-Workshop-2#run_shapespy)
   - [Threads & Processes](Python-Workshop-2#threads-processes)
+
+
+**Python Workshop - NumPy**
+
+  - [Introduction](Python-Workshop-3)
+    - [Who am I?](Python-Workshop-3#who-am-i)
+    - [Referenced Courses](Python-Workshop-3#referenced-courses-materials)
+  - [Overview](Python-Workshop-3#overview)
