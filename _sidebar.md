@@ -40,12 +40,12 @@
 
 **Python Workshop - NumPy**
 
-  - [Introduction](Python-Workshop-3)
-    - [Who am I?](Python-Workshop-3#who-am-i)
-    - [Referenced Courses](Python-Workshop-3#referenced-courses-materials)
-  - [Overview](Python-Workshop-3#overview)
-  - [A Few Short Examples](Python-Workshop-3#a-few-short-examples)
-    - [Creating Arrays](Python-Workshop-3#creating-arrays)
-    - [Broadcasting](Python-Workshop-3#broadcasting)
-    - [Remaining Topics](Python-Workshop-3#remaining-topics)
-  - [Implementing a Matrix Solver](Python-Workshop-3#implementing-a-matrix-solver)
+  - [Introduction](Python-Workshop-3-NumPy)
+    - [Who am I?](Python-Workshop-3-NumPy#who-am-i)
+    - [Referenced Courses](Python-Workshop-3-NumPy#referenced-courses-materials)
+  - [Overview](Python-Workshop-3-NumPy#overview)
+  - [A Few Short Examples](Python-Workshop-3-NumPy#a-few-short-examples)
+    - [Creating Arrays](Python-Workshop-3-NumPy#creating-arrays)
+    - [Broadcasting](Python-Workshop-3-NumPy#broadcasting)
+    - [Remaining Topics](Python-Workshop-3-NumPy#remaining-topics)
+  - [Implementing a Matrix Solver](Python-Workshop-3-NumPy#implementing-a-matrix-solver)
