@@ -44,3 +44,6 @@
     - [Who am I?](Python-Workshop-3#who-am-i)
     - [Referenced Courses](Python-Workshop-3#referenced-courses-materials)
   - [Overview](Python-Workshop-3#overview)
+  - [A Few Short Examples](Python-Workshop-3#a-few-short-examples)
+    - [Creating Arrays](Python-Workshop-3#creating-arrays)
+    - [Broadcasting](Python-Workshop-3#broadcasting)
