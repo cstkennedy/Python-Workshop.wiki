@@ -62,7 +62,15 @@ I may also reference a couple examples from the previous:
 > 
 > Retrieved from  <https://numpy.org/doc/stable/user/whatisnumpy.html>
 
+
+**Managing Expectations**
+
 We can only scratch the surface during a one (1) hour workshop.
+
+For this workshop...
+
+  - a basic understanding of Python is assumed.
+  - **no** prior knowledge of NumPy is assumed.
 
 
 # A Few Short Examples
