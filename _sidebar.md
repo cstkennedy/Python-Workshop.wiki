@@ -51,3 +51,4 @@
   - [Implementing a Matrix Solver](Python-Workshop-3-NumPy#implementing-a-matrix-solver)
     - [Getting Started](Python-Workshop-3-NumPy#getting-started)
     - [The Solver](Python-Workshop-3-NumPy#the-solver)
+  - [Statistics](Python-Workshop-3-NumPy#statistics)
