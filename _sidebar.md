@@ -47,3 +47,5 @@
   - [A Few Short Examples](Python-Workshop-3#a-few-short-examples)
     - [Creating Arrays](Python-Workshop-3#creating-arrays)
     - [Broadcasting](Python-Workshop-3#broadcasting)
+    - [Remaining Topics](Python-Workshop-3#remaining-topics)
+  - [Implementing a Matrix Solver](Python-Workshop-3#implementing-a-matrix-solver)
