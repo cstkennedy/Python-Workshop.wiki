@@ -7,10 +7,10 @@ Email: tkennedy@cs.odu.edu
 # Introduction
 
 > I am going to go for a Raymond Hettinger style presentation,
-> <https://www.cs.odu.edu/~tkennedy/cs330/s21/Public/languageResources/#python-programming-videos>.
+> <https://www.cs.odu.edu/~tkennedy/cs330/latest/Public/languageResources/#python-programming-videos>.
 >
 > These materials are web-centric (i.e., do not need to be printed and are
-> available at <https://www.cs.odu.edu/~tkennedy/numpy-workshop>).
+> available at <https://cstkennedy.dev/Python-Workshop/wiki/Python-Workshop-3-NumPy>).
 
 
 ## Who am I?
@@ -90,7 +90,7 @@ build a Matrix Solver!.
 ## Creating Arrays
 
 The code snippets from this section are extracted from
-[array_creation.py](https://git-community.cs.odu.edu/tkennedy/python-workshop/-/blob/master/NumPy/array_creation.py).
+[array_creation.py](https://github.com/cstkennedy/Python-Workshop/blob/master/NumPy/array_creation.py).
 
 NumPy arrays can be...
 
@@ -144,7 +144,7 @@ NumPy arrays can be...
 ## Broadcasting
 
 The next couple snippets are extracted from
-[broadcasting.py](https://git-community.cs.odu.edu/tkennedy/python-workshop/-/blob/master/NumPy/broadcasting.py).
+[broadcasting.py](https://github.com/cstkennedy/Python-Workshop/blob/master/NumPy/broadcasting.py).
 
 In Python... each element of a list must be updated one at a time. If a list of
 prices needed to be reduced by 10%, each one would need to be multiplied by 0.9
@@ -157,7 +157,7 @@ within a loop...
         price[idx] *= 0.9
 ```
 
-or using a [list comprehension](Python-Workshop#loops-and-listgenerator-comprehensions)...
+or using a [list comprehension](https://github.com/cstkennedy/Python-Workshop/wiki/Python-Workshop#loops-and-listgenerator-comprehensions)...
 
 ```python
     prices = [1.00, 2.95, 8.40, 3.50, 3.30, 16.91]
@@ -185,7 +185,7 @@ succinct overview in its [Why is NumPy
 Fast?](https://numpy.org/doc/stable/user/whatisnumpy.html#why-is-numpy-fast)
 section. 
 
-How much faster is NumPy? Let us run a quick using [benchmark_broadcasting.py](https://git-community.cs.odu.edu/tkennedy/python-workshop/-/blob/master/NumPy/benchmark_broadcasting.py).
+How much faster is NumPy? Let us run a quick using [benchmark_broadcasting.py](https://github.com/cstkennedy/Python-Workshop/blob/master/NumPy/benchmark_broadcasting.py).
 
 ```python
     num_values = 1000000
@@ -230,13 +230,13 @@ There are a few more topics to introduce:
 
 In CS 417/517 Computational Methods... I require students to [implement a
 Matrix Solver... from
-scratch](https://www.cs.odu.edu/~tkennedy/cs417/s21/Assts/matrixSolverExercise/).
+scratch](https://www.cs.odu.edu/~tkennedy/cs417/latest/Assts/matrixSolverExercise/).
 NumPy provides implementations of matrix operations (e.g., multiplication).
 Let us implement a quick NumPy based Matrix solver, for this [Discrete Case
 Least Squares Approximation
-Problem](https://www.cs.odu.edu/~tkennedy/cs417/s21/Public/approximationExample2/).
+Problem](https://www.cs.odu.edu/~tkennedy/cs417/latest/Public/approximationExample2/).
 The code snippets in this section are extracted from
-[least_squares.py](https://git-community.cs.odu.edu/tkennedy/python-workshop/-/blob/master/NumPy/least_squares.py).
+[least_squares.py](https://github.com/cstkennedy/Python-Workshop/blob/master/NumPy/least_squares.py).
 
 
 ## Getting Started
@@ -309,7 +309,7 @@ The augmented `XTX|XTY` matrix is what we are going to solve. *Note that the
 
 ## The Solver
 
-A Gaussian Elimination Matrix solver can viewed as [4 operations](https://www.cs.odu.edu/~tkennedy/cs417/s21/Assts/matrixSolverExercise/):
+A Gaussian Elimination Matrix solver can viewed as [4 operations](https://www.cs.odu.edu/~tkennedy/cs417/latest/Assts/matrixSolverExercise/):
 
   1. Pivot
   2. Scale
